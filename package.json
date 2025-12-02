@@ -1,23 +1,23 @@
 {
   "created_by": "Ayelet Technology Private Limited",
-  "name": "unreal-analyzer",
+  "name": "@iflow-mcp/unreal-analyzer",
   "version": "0.1.0",
   "description": "MCP server for analyzing Unreal Engine source code",
   "license": "MIT",
   "type": "module",
-  "main": "build/index.js",
-  "types": "build/index.d.ts",
+  "main": "src/simple-mcp.js",
+  "bin": {
+    "unreal-analyzer": "src/simple-mcp.js"
+  },
   "scripts": {
-    "build": "tsc",
-    "start": "node build/index.js",
+    "build": "echo 'No build needed'",
+    "start": "node src/index.js",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
     "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch"
   },
   "dependencies": {
-    "@modelcontextprotocol/create-server": "^0.1.0",
-    "glob": "^8.1.0",
-    "tree-sitter": "^0.20.1",
-    "tree-sitter-cpp": "^0.20.0"
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "glob": "^8.1.0"
   },
   "devDependencies": {
     "@types/glob": "^8.1.0",
